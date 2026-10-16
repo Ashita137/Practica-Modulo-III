@@ -1,0 +1,29 @@
+------ Practica 3 ------
+date
+ip addr
+
+(PowerShell)
+ping 192.168.126.130 
+
+sudo systemctl enable sshd
+systemctl status sshd
+
+(PowerShell)
+ssh acespedes@192.168.126.130 
+yes
+ifconfig
+exit
+ssh-keygen
+notepad C:\Users\alexa\.ssh\id_ed25519.pub
+
+mkdir .ssh
+cd .ssh
+vi authorized_keys
+:wq
+cat authorized_keys
+
+(PowerShell)
+cls
+ssh acespedes@192.168.126.130 
+
+date

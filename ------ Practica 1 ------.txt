@@ -1,0 +1,15 @@
+------ Practica 1 ------
+date
+sudo vi /etc/default/grub
+GRUB_TIMEOUT de 5 a 20
+cat /etc/default/grub
+reboot
+rd.break (enter y ctrl + x)
+mount -o remount,rw /sysroot
+chroot /sysroot
+passwd root
+touch /autore.label
+exit
+exit
+su root
+date
