@@ -1,17 +1,15 @@
------- Practica 2 ------
-
 Parte 1:
-date
 vi copia_home.sh
 !/bin/bash
-FECHA = $(date + "%d-%m-%Y:%H:%M")
+FECHA=$(date + "%d-%m-%Y:%H:%M")
 tar -czvf /home/$(whoami)/copia_home_$FECHA.tar.gz /home/$(whoami)
 echo "El archivo se creo de manera correcta."
-:wq
+
 sudo chmod +x copia_home.sh
 ls
+
 ./copia_home.sh
-ls
+ls /tmp  
 
 Parte 2:
 vi if_resultado.sh
@@ -19,12 +17,12 @@ vi if_resultado.sh
 read -p "Ingresa el nombre del archivo:" NOMBRE
 ifconfig > /home/$(whoami)/Desktop/"$NOMBRE".txt
 echo "Creo correctamente el archivo"
-:wq
+
 sudo chmod +x if_resultado.sh
 ls
+
 ./if_resultado.sh
 ashley
 cd Desktop
 ls
-cat Ashley.txt
-date
+cat ashley.txt
